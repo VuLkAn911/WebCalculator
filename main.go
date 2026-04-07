@@ -42,6 +42,8 @@ func calculateHandler(w http.ResponseWriter, r *http.Request) {
 		result = a * b
 	case "/":
 		if b == 0 {
+			fmt.Fprintf(w, "Ошибка деление на 0")
+			return
 		}
 		result = a / b
 	// TODO: Реализуйте вычитание (-)
