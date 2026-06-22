@@ -9,6 +9,7 @@ func main() {
 	// Регистрируем наш обработчик
 	http.HandleFunc("/calculate", calculateHandler)
 
+	
 	fmt.Println("Server is listening on port 8080...")
 	// Запускаем сервер
 	http.ListenAndServe(":8080", nil)
